@@ -15,8 +15,8 @@ const bookSchema = new mongoose.Schema({
     description: {
         type: String,
         trim: true,
-        maxlength: 500
-    },
+        maxlength: 500  
+      },
     coverUrl: {
         type: String,
         trim: true

@@ -2,11 +2,11 @@
   "name": "server",
   "version": "1.0.0",
   "description": "",
-  "main": "./src/server.js",
+  "main": "./dist/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon ./src/server.js",
-    "start": "node dist/src/server.js",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
     "build": "  tsc -p tsconfig.json",
     "dev:Ts": "tsx watch src/server.ts"
   },
